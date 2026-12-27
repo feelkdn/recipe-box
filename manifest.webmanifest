@@ -1,0 +1,26 @@
+{
+  "name": "우리집 레시피",
+  "short_name": "우리집 레시피",
+  "description": "우리집 레시피를 폰에 모아 두는 나만의 레시피 상자",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "ko",
+  "background_color": "#F4F5F0",
+  "theme_color": "#F4F5F0",
+  "prefer_related_applications": false,
+  "share_target": {
+    "action": "./import",
+    "method": "GET",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": { "title": "title", "text": "text", "url": "url" }
+  },
+  "icons": [
+    { "src": "icon-192-v2.png", "type": "image/png", "sizes": "192x192", "purpose": "any" },
+    { "src": "icon-512-v2.png", "type": "image/png", "sizes": "512x512", "purpose": "any" },
+    { "src": "icon-192-v2.png", "type": "image/png", "sizes": "192x192", "purpose": "maskable" },
+    { "src": "icon-512-v2.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ]
+}
